@@ -1,4 +1,4 @@
-# MLOps Lab CIE 1
+# MLOps Lab CIE
 
 PayFlow transaction processing time prediction project for the MLOps lab test.
 
@@ -10,6 +10,7 @@ PayFlow transaction processing time prediction project for the MLOps lab test.
 ## Run Order
 
 ```bash
+cd MLOPs_Lab_CIE
 python src/train.py
 python src/api.py --write-result
 python src/register_model.py
