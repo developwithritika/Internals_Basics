@@ -1,0 +1,7 @@
+{
+    "model_name": "GradientBoosting",
+    "version": "1.0",
+    "run_id": "11062dcc91d04d4fa090bfc4a0713d7d",
+    "rmse": 0.5924227398972888,
+    "mae": 0.4670212803094893
+}

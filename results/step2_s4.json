@@ -1,0 +1,17 @@
+{
+    "health_endpoint": "/health",
+    "predict_endpoint": "/infer",
+    "port": 9000,
+    "health_response": {
+        "status": "running",
+        "model": "GradientBoosting",
+        "version": "1.0"
+    },
+    "test_input": {
+        "txn_amount": 61668.0,
+        "merchant_risk_score": 0.6,
+        "is_international": 0,
+        "gateway_load": 0.5
+    },
+    "prediction": 3.277554551472501
+}

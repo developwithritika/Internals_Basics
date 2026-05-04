@@ -1,0 +1,7 @@
+{
+    "registered_model_name": "payflow-processing-seconds-predictor",
+    "version": 1,
+    "run_id": "11062dcc91d04d4fa090bfc4a0713d7d",
+    "source_metric": "rmse",
+    "source_metric_value": 0.5924227398972888
+}

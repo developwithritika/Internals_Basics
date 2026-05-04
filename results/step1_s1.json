@@ -1,0 +1,18 @@
+{
+    "experiment_name": "payflow-processing-seconds",
+    "models": [
+        {
+            "name": "RandomForest",
+            "mae": 0.5123800000000001,
+            "rmse": 0.6782178750224743
+        },
+        {
+            "name": "GradientBoosting",
+            "mae": 0.4670212803094893,
+            "rmse": 0.5924227398972888
+        }
+    ],
+    "best_model": "GradientBoosting",
+    "best_metric_name": "rmse",
+    "best_metric_value": 0.5924227398972888
+}
